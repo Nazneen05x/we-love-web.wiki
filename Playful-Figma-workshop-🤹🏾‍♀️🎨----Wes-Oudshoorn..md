@@ -12,4 +12,13 @@ Ik ben al gewend om te werken met de adobe programma's, dus het werken met Figma
 
 Ondanks dat ik best wel veel weet van Figma, heb ik toch wat kunnen leren, tijdens deze workshop.
 
+## Wat heb ik geleerd tijdens deze Workshop?:
 
+**Figma basics:**
+* Style library. (short cut- Shift  A - Auto layout)
+* Auto-layout.
+* Duplicate and edit.
+
+## Mijn werk (design) die ik heb gemaakt tijdens de workshop:
+
+<img width="900" alt="Scherm­afbeelding 2023-04-13 om 00 53 03" src="https://user-images.githubusercontent.com/112861261/231603455-bb2ae65f-0a72-4196-ae19-99928192be81.png">
