@@ -25,5 +25,6 @@ Ondanks dat ik best wel veel weet van Figma, heb ik toch wat kunnen leren, tijde
 
 
 ## Mijn werk (design) die ik heb gemaakt tijdens de workshop:
+> Bekijk hier mijn Figma bestand: https://www.figma.com/file/nPVCt8tHEfPizJHKBFM8Tp/Workshop%3A-Playful-Figma?t=1HtuFPWi2xBuWSBb-0
 
 <img width="900" alt="Scherm­afbeelding 2023-04-13 om 00 53 03" src="https://user-images.githubusercontent.com/112861261/231603455-bb2ae65f-0a72-4196-ae19-99928192be81.png">
