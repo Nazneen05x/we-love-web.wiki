@@ -1,5 +1,8 @@
 # _Wes Oudshoorn: Playful exploration is one of the coolest things about being a designer/developer._
 
+### Wes Oudshoorn
+* Designer (freelance)
+* Founder at AppSignal
 
 ## Playful Figma workshop:
 
