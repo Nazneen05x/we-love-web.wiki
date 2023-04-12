@@ -6,11 +6,12 @@ Vrijdag 17-02-2023, heeft Susan Lau een we love web gegeven bij ons op school. Z
 
 **Info dat bij mij is gebleven:**
 
-- Class goede namen geven.
+- Class goede namen geven (in het engels zodat iedereen het begrijpt)
 - Communiceren communiceren.
 - Neem dingen niet persoonlijk.
 
 - Altijd eerst de basis goed hebben staan.
+
 
 ## Aantekeningen  die ik tijdens de talk heb gemaakt:
 <img src="https://user-images.githubusercontent.com/112861261/231606578-62c7591e-6616-49f1-ba89-40dde36e32ea.jpg" width="400">
