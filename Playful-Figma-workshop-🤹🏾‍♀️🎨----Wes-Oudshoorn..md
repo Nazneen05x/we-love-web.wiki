@@ -15,9 +15,14 @@ Ondanks dat ik best wel veel weet van Figma, heb ik toch wat kunnen leren, tijde
 ## Wat heb ik geleerd tijdens deze Workshop?:
 
 **Figma basics:**
-* Style library. (short cut- Shift  A - Auto layout)
-* Auto-layout.
+* Style library. 
+* Auto-layout (short cut- Shift  A - Auto layout).
 * Duplicate and edit.
+
+## Style library:
+<img width="400" alt="Scherm­afbeelding 2023-04-13 om 00 55 08" src="https://user-images.githubusercontent.com/112861261/231603853-0adfd07c-764a-4d85-9f32-a018510a7bb2.png">
+
+
 
 ## Mijn werk (design) die ik heb gemaakt tijdens de workshop:
 
