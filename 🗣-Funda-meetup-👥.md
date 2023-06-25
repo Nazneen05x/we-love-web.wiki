@@ -22,7 +22,14 @@ Why comment code?
 
 Hieronder mijn aantekeningen:
 
-![image](https://github.com/Nazneen05x/we-love-web/assets/112861261/5b12de5a-02dc-4b6f-b3c5-72f92e0f54e7)
+<img width="400" alt="" src="https://github.com/Nazneen05x/we-love-web/assets/112861261/5b12de5a-02dc-4b6f-b3c5-72f92e0f54e7">
+
+<img width="600" alt="" src="https://github.com/Nazneen05x/we-love-web/assets/112861261/c99a7bee-37f0-4768-814f-e7b1ad0943b4">
+
+<img width="600" alt="" src="https://github.com/Nazneen05x/we-love-web/assets/112861261/01a498e4-a761-4c3d-8c2c-1bc6e7585332">
+
+
+
 
 
 
