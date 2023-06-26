@@ -29,4 +29,5 @@ Ik heb natuurlijk nog veel meer geleerd, deze twee dagen. Maar deze drie heb ik 
 
 
 
+<img width="960" alt="Scherm­afbeelding 2023-06-26 om 02 20 48" src="https://github.com/Nazneen05x/we-love-web/assets/112861261/17e44f77-ce21-4b82-8727-cebfb2f95dd6">
 
