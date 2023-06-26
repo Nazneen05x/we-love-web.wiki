@@ -22,5 +22,9 @@ Ik ben donderdag 8 juni 2023 en vrijdag 9 juni 2023, naar CSS Day geweest. Twee 
 <img width="400" alt="" src="https://github.com/Nazneen05x/we-love-web/assets/112861261/5b9b7014-49ac-41de-bd32-b5b55dfe906a">
 
 
+<img width="700" alt="Scherm­afbeelding 2023-06-26 om 02 20 17" src="https://github.com/Nazneen05x/we-love-web/assets/112861261/9ab487b7-c81a-4b0f-bf74-0743d87fd16f">
+<img width="700" alt="Scherm­afbeelding 2023-06-26 om 02 20 31" src="https://github.com/Nazneen05x/we-love-web/assets/112861261/12388186-4a96-4644-ac71-7dc6403ff866">
+
+
 
 
