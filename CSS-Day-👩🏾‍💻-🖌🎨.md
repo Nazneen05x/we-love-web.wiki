@@ -11,3 +11,11 @@ Ik ben donderdag 8 juni 2023 en vrijdag 9 juni 2023, naar CSS Day geweest. Twee 
 * Heydon Pickering: Scope in CSS
 * Manuel Matuzović: Structuring & Restructuring
 
+**Wat ik heb geleerd:**
+
+* Popover - modal - Dialog
+* :Has 
+* View-transition
+
+
+
