@@ -27,7 +27,7 @@ Ik heb natuurlijk nog veel meer geleerd, deze twee dagen. Maar deze drie heb ik 
 <img width="700" alt="Scherm­afbeelding 2023-06-26 om 02 20 17" src="https://github.com/Nazneen05x/we-love-web/assets/112861261/9ab487b7-c81a-4b0f-bf74-0743d87fd16f">
 <img width="700" alt="Scherm­afbeelding 2023-06-26 om 02 20 31" src="https://github.com/Nazneen05x/we-love-web/assets/112861261/12388186-4a96-4644-ac71-7dc6403ff866">
 
-
+## Jhey Tompkins: Creative Coding:
 
 <img width="960" alt="Scherm­afbeelding 2023-06-26 om 02 20 48" src="https://github.com/Nazneen05x/we-love-web/assets/112861261/17e44f77-ce21-4b82-8727-cebfb2f95dd6">
 
