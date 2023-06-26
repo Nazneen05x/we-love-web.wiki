@@ -1,5 +1,7 @@
 Ik ben donderdag 8 juni 2023 en vrijdag 9 juni 2023, naar CSS Day geweest. Twee lange dagen met toffe en leuke sprekers die interessante talks (lezingen) hebben gegeven. Deze twee dagen heb ik veel geleerd over CSS.
 
+<img width="600" alt="" src="https://github.com/Nazneen05x/we-love-web/assets/112861261/41c630a9-8a21-40c4-91ac-c9d328b5ca0b">
+
 
 **Mijn favoriete sprekers (talks):**
 
