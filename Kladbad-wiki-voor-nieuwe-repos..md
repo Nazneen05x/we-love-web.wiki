@@ -23,7 +23,7 @@
 `In de bouwfase realiseer je de beslissingen uit de ontwerpfase.`
 
 ##  Definitions of done ✅
-* Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren✅
+* Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren
 
 ***
 
@@ -31,7 +31,7 @@
 `In de integratiefase voer je de aanpassingen door zodat iedereen ze kan zien.`
 
 ## Definitions of done ✅
-* Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten✅
+* Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
 * De code staat op Github en heeft een live url
 
 ***
