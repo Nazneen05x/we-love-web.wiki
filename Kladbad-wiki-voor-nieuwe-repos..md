@@ -4,12 +4,17 @@
 
 
 
+## Definitions of done ✅
+* Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren✅
+
 
 ***
 
 # Ontwerpfase 👩🏾‍🎨
 `In de ontwerpfase neem je ontwerpbeslissingen en zorg je dat je precies weet wat je moet gaan bouwen.`
 
+## Definitions of done ✅
+* Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen 
 
 ***
 
@@ -17,6 +22,8 @@
 
 `In de bouwfase realiseer je de beslissingen uit de ontwerpfase.`
 
+##  Definitions of done ✅
+* Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren✅
 
 ***
 
