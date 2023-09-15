@@ -30,12 +30,18 @@
 # Integratiefase 👩🏾‍🏭
 `In de integratiefase voer je de aanpassingen door zodat iedereen ze kan zien.`
 
+## Definitions of done ✅
+* Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten✅
+* De code staat op Github en heeft een live url
 
 ***
 
 
 # Testfase  👩🏾‍🔬
 `In de testfase controleer je of jouw aanpassingen werken zoals bedoeld en pas je zo nodig jouw ontwerp of de code aan om te beantwoorden aan jouw bevindingen.`
+
+## Definitions of done ✅
+* Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
 
 ***
 
