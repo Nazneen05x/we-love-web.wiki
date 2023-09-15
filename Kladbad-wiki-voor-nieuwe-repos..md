@@ -29,3 +29,8 @@
 
 # Testfase  👩🏾‍🔬
 `In de testfase controleer je of jouw aanpassingen werken zoals bedoeld en pas je zo nodig jouw ontwerp of de code aan om te beantwoorden aan jouw bevindingen.`
+
+***
+
+## Definitions of done ✅
+* Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
