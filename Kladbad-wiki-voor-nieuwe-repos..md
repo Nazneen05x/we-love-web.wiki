@@ -2,6 +2,9 @@
 
 `In de analysefase inventariseer je wat er moet gebeuren om een taak uit te voeren.`
 
+##  WEEK 1: .......
+
+## 🗓️ Maandag 00/00/2023 
 
 
 ## Definitions of done ✅
